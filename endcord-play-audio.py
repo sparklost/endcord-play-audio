@@ -11,8 +11,8 @@ support_media = (
 assert support_media, "This extension doesn't work with endcord-lite"
 
 EXT_NAME = "Play Audio"
-EXT_VERSION = "0.1.1"
-EXT_ENDCORD_VERSION = "1.5.0"
+EXT_VERSION = "0.1.2"
+EXT_ENDCORD_VERSION = "1.6.0"
 EXT_DESCRIPTION = "An extension that adds commands for playing audio files in voice call and as voice message"
 EXT_SOURCE = "https://github.com/sparklost/endcord-play-audio"
 EXT_COMMAND_ASSIST = (
