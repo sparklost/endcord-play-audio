@@ -4,14 +4,8 @@ import os
 
 from endcord import peripherals
 
-support_media = (
-    importlib.util.find_spec("av") is not None and
-    importlib.util.find_spec("PIL") is not None
-)
-assert support_media, "This extension doesn't work with endcord-lite"
-
 EXT_NAME = "Play Audio"
-EXT_VERSION = "0.1.2"
+EXT_VERSION = "0.1.3"
 EXT_ENDCORD_VERSION = "1.6.0"
 EXT_DESCRIPTION = "An extension that adds commands for playing audio files in voice call and as voice message"
 EXT_SOURCE = "https://github.com/sparklost/endcord-play-audio"
@@ -20,6 +14,10 @@ EXT_COMMAND_ASSIST = (
     ("voice_play_audio_file *[path] - play audio file while in voice call or stop playback", "voice_play_audio_file"),
     ("voice_play_audio_file_nomix *[path] - play audio file while in voice call with pausing microphone audio", "voice_play_audio_file_nomix"),
 )
+
+support_media = importlib.util.find_spec("av") is not None
+assert support_media, "This extension works only with endcord level FULL"
+
 logger = logging.getLogger(__name__)
 
 
